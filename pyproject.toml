@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+[project]
+name = "sqlite-index-audit"
+version = "0.1.0"
+description = "Read-only SQLite index inventory and duplicate-index report."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+license = { file = "LICENSE" }
+[project.scripts]
+sqlite-index-audit = "sqlite_index_audit.cli:main"
+[tool.setuptools.packages.find]
+where = ["src"]
